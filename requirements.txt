@@ -1,0 +1,6 @@
+Create a file named requirements.txt and paste these four library names:
+text
+streamlit
+pandas
+scikit-learn
+requests
